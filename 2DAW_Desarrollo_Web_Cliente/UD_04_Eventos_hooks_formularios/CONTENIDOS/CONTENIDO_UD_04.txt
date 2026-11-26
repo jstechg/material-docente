@@ -1,0 +1,15 @@
+DOCUMENTO CON EL CONTENIDO COMPLETO DEL CURSO:
+https://github.com/jstechg/material-docente/blob/main/2DAW_Desarrollo_Web_Cliente/26-27_MANUAL_COMPLETO_DWEC.pdf
+
+
+
+SECCIONES QUE CORRESPONDEN A UD04 Eventos, hooks, formularios.
+    • Pág. 7, 1.15: módulos ES, import y export.
+    • Pág. 29: ejemplo de lista de tareas, como transición UT03 → UT04.
+    • Págs. 30–33, bloque 5 completo: eventos, addEventListener, objeto event, bubbling/capture, preventDefault, formularios, validación, regex, delegación, etc. El manual introduce aquí precisamente addEventListener y el objeto del evento. 
+    • Pág. 39: React básico como repaso.
+    • Pág. 40: eventos React y useState. 
+    • Pág. 41: listas, estado con arrays y formularios controlados. 
+    • Pág. 42 y comienzo de 43: useEffect, dependencias y useRef. useEffect incluye además la limpieza de temporizadores/suscripciones, que es importante para la 4.07. 26-27_MANUAL_COMPLETO_DWEC(2).pdf
+    • Pág. 44: no estudiar ahora fetch ni localStorage, porque corresponden a UT05 y UT06; sólo utilizaría el cuadro-resumen de React.
+    • Págs. 45–46: ejemplo opcional, porque mezcla contenidos de almacenamiento que todavía no corresponden.
